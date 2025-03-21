@@ -19,7 +19,8 @@ Admins can access all users and job applications.
 Candidates can only access their own data.
 Role-Based Access Control (RBAC) using Policies
 Implement authorization to restrict access based on roles.
- 
+
+
 <!-- pratiksha.palkar@roxiler.com -->
 
 Things you may want to cover:
